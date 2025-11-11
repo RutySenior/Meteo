@@ -1,0 +1,17 @@
+<h1>MeteoNow</h1>
+
+<app-search-bar (search)="searchCity($event)"></app-search-bar>
+
+<app-weather-card [weather]="currentWeather"></app-weather-card>
+
+<div *ngIf="currentWeather">
+  <button (click)="addFavorite(currentWeather.name)">Aggiungi ai preferiti</button>
+  <button (click)="goToForecast(currentWeather.name)">Vedi previsioni</button>
+</div>
+
+<h3>Preferiti</h3>
+<ul>
+  <li *ngFor="let fav of favorites" (click)="searchCity(fav)">
+    {{ fav }}
+  </li>
+</ul>
