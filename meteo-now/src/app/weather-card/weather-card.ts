@@ -3,9 +3,10 @@ import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-weather-card',
+  standalone: true,
   imports: [CommonModule],
-  templateUrl: './weather-card.component.html',
-  styleUrls: ['./weather-card.component.css']
+  templateUrl: './weather-card.html',
+  styleUrls: ['./weather-card.css']
 })
 export class WeatherCard {
   @Input() weather: any;
