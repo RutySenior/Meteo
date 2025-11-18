@@ -1,0 +1,41 @@
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.forecast-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.25);
+  transition: 0.25s;
+}
+
+.forecast-card:hover {
+  background: rgba(255,255,255,0.28);
+  transform: translateY(-3px);
+}
+
+.forecast-card img {
+  width: 70px;
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+}
+
+a {
+  display: inline-block;
+  margin-top: 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  opacity: 0.8;
+  transition: 0.2s;
+}
+
+a:hover {
+  opacity: 1;
+}

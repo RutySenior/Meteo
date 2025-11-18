@@ -41,6 +41,6 @@ export class Favorites {
   }
 
   goToForecast(city: string) {
-    this.router.navigate(['/forecast', city]);
+    this.router.navigate(['../forecast/forecast', city]);
   }
 }

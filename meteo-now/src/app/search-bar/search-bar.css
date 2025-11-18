@@ -1,0 +1,39 @@
+.search-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  font-size: 1.1rem;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.35);
+  color: #1a1a1a;
+  outline: none;
+}
+
+.search-button {
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.35);
+  border: 1px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  font-weight: bold;
+  border-radius: 14px;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.search-button:hover {
+  background: rgba(255,255,255,0.55);
+  transform: translateY(-2px);
+}

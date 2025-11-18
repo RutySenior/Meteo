@@ -7,7 +7,6 @@
 <!-- Azioni sulla città trovata -->
 <div *ngIf="currentWeather">
   <button (click)="addFavorite(currentWeather.name)">⭐ Aggiungi ai preferiti</button>
-  <button (click)="goToForecast(currentWeather.name)">📅 Vedi previsioni</button>
 </div>
 
 <!-- Lista preferiti -->

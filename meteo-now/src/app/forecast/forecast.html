@@ -1,11 +1,9 @@
-<h2>Previsioni 5 giorni per {{ city }}</h2>
-
-<div class="forecast-grid">
-  <div class="forecast-card" *ngFor="let day of forecast">
-    <p>{{ day.dt_txt | date:'EEEE dd/MM' }}</p>
-    <img [src]="'https://openweathermap.org/img/wn/' + day.weather[0].icon + '@2x.png'"/>
-    <p>{{ day.main.temp }}°C</p>
-  </div>
-</div>
-
+<h2>Previsioni 5 giorni per {{ city }}</h2> 
+<div class="forecast-grid"> 
+ <div class="forecast-card" *ngFor="let day of forecast"> 
+    <p>{{ day.dt_txt | date:'EEEE dd/MM' }}</p> 
+    <img [src]="'https://openweathermap.org/img/wn/' + day.weather[0].icon + '@2x.png'"/> 
+    <p>{{ day.main.temp }}°C</p> 
+ </div> 
+</div> 
 <a routerLink="/">← Torna alla Home</a>

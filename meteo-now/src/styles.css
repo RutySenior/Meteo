@@ -1,4 +1,35 @@
-/* You can add global styles to this file, and also import other style files */
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #4d79ff, #8ab6ff);
+  min-height: 100vh;
+  color: white;
+  padding: 25px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* CONTAINER GENERALE */
+.main-container {
+  max-width: 900px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ANIMAZIONI */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

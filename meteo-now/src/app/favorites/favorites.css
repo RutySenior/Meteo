@@ -1,0 +1,43 @@
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: white;
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.35);
+  border: 1px solid rgba(255,255,255,0.35);
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.35);
+  border: 1px solid rgba(255,255,255,0.35);
+}
+
+.favorite-item {
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.35);
+  border: 1px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  font-weight: bold;
+  border-radius: 14px;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.favorite-item:hover {
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.35);
+  border: 1px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  font-weight: bold;
+  border-radius: 14px;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
